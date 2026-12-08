@@ -1,0 +1,5 @@
+{
+  "name": "wedding-feedback",
+  "private": true,
+  "dependencies": { "@vercel/blob": "latest" }
+}
